@@ -1,0 +1,28 @@
+
+body { 
+    font-family: Arial, sans-serif; 
+    background: #fff; 
+}
+table { 
+    border-collapse: collapse; 
+    width: 60%; 
+    margin: 30px auto; 
+}
+th, td { 
+    border: 1px solid #ddd; 
+    padding: 8px; 
+    text-align: left; 
+}
+th { 
+    background: #f7c6c7; 
+}
+.section { 
+    background: #f7c6c7; 
+    font-weight: bold; 
+    text-align: center; 
+}
+footer { 
+    text-align: center; 
+    margin-top: 30px; 
+    color: #888; 
+}
